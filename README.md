@@ -1,5 +1,8 @@
 # AI Code Reviewer
 
+> [!CAUTION]
+> This project will no longer be updated. It is from the early days of LLMs. There are now much better ways to have agents review your code.
+
 AI Code Reviewer is a GitHub Action that leverages OpenAI's large language models to provide intelligent feedback and
 suggestions on  your pull requests. This powerful tool helps improve code quality and saves developers time by
 automating the code review process.
